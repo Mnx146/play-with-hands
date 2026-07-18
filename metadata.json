@@ -1,0 +1,6 @@
+{
+  "name": "Stone Paper Scissors",
+  "description": "An offline Stone Paper Scissors game featuring smart computer play, localized global leaderboard, retro-synth sound effects, and vibrant neon arcade animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

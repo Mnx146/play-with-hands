@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer neon glowing ring -->
+    <path
+        android:pathData="M54,16 A38,38 0 1 0 54,92 A38,38 0 1 0 54,16 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#FF00E5FF"
+        android:fillColor="#1B1145" />
+
+    <!-- Secondary decorative glowing ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1 0 54,84 A30,30 0 1 0 54,24 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFF007F"
+        android:fillColor="#00000000" />
+
+    <!-- Center Trophy/Arcade Emblem -->
+    <path
+        android:fillColor="#FFFFD700"
+        android:pathData="M44,40 L44,44 C44,49.52 48.48,54 54,54 C59.52,54 64,49.52 64,44 L64,40 Z" />
+    <path
+        android:fillColor="#FFFFD700"
+        android:pathData="M52,54 L56,54 L56,66 L52,66 Z" />
+    <path
+        android:fillColor="#FFFFD700"
+        android:pathData="M42,66 L66,66 L66,70 L42,70 Z" />
+</vector>
